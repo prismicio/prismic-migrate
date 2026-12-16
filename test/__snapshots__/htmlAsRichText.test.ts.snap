@@ -736,28 +736,6 @@ exports[`transforms HTML to rich text > image > prismic 1`] = `
 ]
 `;
 
-exports[`transforms HTML to rich text > image > prismic eu 1`] = `
-[
-  {
-    "alt": "foo",
-    "copyright": null,
-    "dimensions": {
-      "height": 1602,
-      "width": 2400,
-    },
-    "edit": {
-      "background": "transparent",
-      "x": 399,
-      "y": 259,
-      "zoom": 1.5,
-    },
-    "id": "",
-    "type": "image",
-    "url": "https://images.eu.prismic.io/200629-sms-hoy/f0a757f6-770d-4eb8-a08b-f1727f1a58e4_guilherme-romano-KI2KaOeT670-unsplash.jpg?auto=format%2Ccompress&rect=399%2C259%2C1600%2C1068&w=2400&h=1602",
-  },
-]
-`;
-
 exports[`transforms HTML to rich text > image > relative 1`] = `
 [
   {
