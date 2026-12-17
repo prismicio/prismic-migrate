@@ -28,7 +28,11 @@ export const serializeImage = (node: Element): RTImageNode => {
 	let zoom = 1
 
 	// Attempt to infer the image dimensions from the URL imgix parameters.
-	if (url.hostname === "images.prismic.io") {
+	if (
+		/^images\.(.+\.)?(prismic\.io|wroom\.io|dev-tools-wroom\.com|marketing-tools-wroom\.com|platform-wroom\.com|wroom\.test)$/.test(
+			url.hostname,
+		)
+	) {
 		if (url.searchParams.has("w")) {
 			width = Number(url.searchParams.get("w"))
 		}

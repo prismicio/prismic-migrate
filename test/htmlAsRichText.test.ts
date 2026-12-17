@@ -162,6 +162,17 @@ describe("transforms HTML to rich text", () => {
 			input: /* html */ `<img src="https://images.prismic.io/200629-sms-hoy/f0a757f6-770d-4eb8-a08b-f1727f1a58e4_guilherme-romano-KI2KaOeT670-unsplash.jpg?auto=format%2Ccompress&rect=399%2C259%2C1600%2C1068&w=2400&h=1602" alt="foo" />`,
 		})
 
+		it.each([
+			["images.eu.prismic.io", 2400],
+			["images.wroom.io", 2400],
+			["images.example.com", undefined],
+			["images.notprismic.io", undefined],
+		])("reads the width of %s images as %s", (host, width) => {
+			const { result } = htmlAsRichText(`<img src="https://${host}/repo/foo.png?w=2400" />`)
+
+			expect(result[0]).toMatchObject({ dimensions: { width } })
+		})
+
 		testHTMLAsRichTextHelper("empty alt", {
 			input: /* html */ `<img src="https://example.com/foo.png" alt="" />`,
 		})
