@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.0.3](https://github.com/prismicio/prismic-migrate/compare/v0.0.2...v0.0.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* read image sizes from image URLs on any Prismic host ([#8](https://github.com/prismicio/prismic-migrate/issues/8)) ([92c3d2b](https://github.com/prismicio/prismic-migrate/commit/92c3d2bffbfc60f49cf9164d9d4b65be996dad2a))
+
 ### [0.0.2](https://github.com/prismicio/prismic-migrate/compare/v0.0.1...v0.0.2) (2024-09-24)
 
 ### Features
